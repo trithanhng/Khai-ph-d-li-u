@@ -1,0 +1,168 @@
+{
+  "k": 9,
+  "silhouette": 0.3158051607748032,
+  "clusters": [
+    {
+      "cluster": 0,
+      "n": 307,
+      "yield_mean": 72654.61889250814,
+      "rain_mean": 1987.0684039087948,
+      "temp_mean": 23.708482380811372,
+      "pest_mean": 110418.6048208469,
+      "top_crops": [
+        "Potatoes",
+        "Maize",
+        "Rice, paddy"
+      ],
+      "top_areas": [
+        "Brazil",
+        "Colombia",
+        "Thailand"
+      ]
+    },
+    {
+      "cluster": 1,
+      "n": 2388,
+      "yield_mean": 27359.995469011727,
+      "rain_mean": 399.41247906197657,
+      "temp_mean": 22.64469290898939,
+      "pest_mean": 5461.16452680067,
+      "top_crops": [
+        "Wheat",
+        "Sorghum",
+        "Maize"
+      ],
+      "top_areas": [
+        "Burkina Faso",
+        "Mauritania",
+        "Zimbabwe"
+      ]
+    },
+    {
+      "cluster": 2,
+      "n": 2305,
+      "yield_mean": 54124.53512798264,
+      "rain_mean": 781.8477223427332,
+      "temp_mean": 10.112618438177874,
+      "pest_mean": 8678.001626898047,
+      "top_crops": [
+        "Wheat",
+        "Maize",
+        "Soybeans"
+      ],
+      "top_areas": [
+        "Bulgaria",
+        "Romania",
+        "Kazakhstan"
+      ]
+    },
+    {
+      "cluster": 3,
+      "n": 3580,
+      "yield_mean": 33342.6187905028,
+      "rain_mean": 1422.1734636871508,
+      "temp_mean": 22.883133824276282,
+      "pest_mean": 3280.949273743017,
+      "top_crops": [
+        "Maize",
+        "Rice, paddy",
+        "Sorghum"
+      ],
+      "top_areas": [
+        "Burundi",
+        "Uganda",
+        "Rwanda"
+      ]
+    },
+    {
+      "cluster": 4,
+      "n": 943,
+      "yield_mean": 153002.6468716861,
+      "rain_mean": 1995.5652173913043,
+      "temp_mean": 25.576617821909444,
+      "pest_mean": 4691.245832449629,
+      "top_crops": [
+        "Potatoes",
+        "Cassava",
+        "Plantains and others"
+      ],
+      "top_areas": [
+        "Jamaica",
+        "Nicaragua",
+        "Mauritius"
+      ]
+    },
+    {
+      "cluster": 5,
+      "n": 594,
+      "yield_mean": 307494.60814814793,
+      "rain_mean": 981.1346801346801,
+      "temp_mean": 12.119629563309866,
+      "pest_mean": 24667.752171717173,
+      "top_crops": [
+        "Potatoes",
+        "Sweet potatoes",
+        "Plantains and others"
+      ],
+      "top_areas": [
+        "Japan",
+        "Australia",
+        "New Zealand"
+      ]
+    },
+    {
+      "cluster": 6,
+      "n": 949,
+      "yield_mean": 63035.63329820864,
+      "rain_mean": 868.6174920969441,
+      "temp_mean": 15.099109828527636,
+      "pest_mean": 65150.14261327714,
+      "top_crops": [
+        "Maize",
+        "Soybeans",
+        "Wheat"
+      ],
+      "top_areas": [
+        "Italy",
+        "France",
+        "Argentina"
+      ]
+    },
+    {
+      "cluster": 7,
+      "n": 954,
+      "yield_mean": 168615.53773584907,
+      "rain_mean": 553.3679245283018,
+      "temp_mean": 21.22206051606209,
+      "pest_mean": 7680.521603773585,
+      "top_crops": [
+        "Potatoes",
+        "Sweet potatoes",
+        "Cassava"
+      ],
+      "top_areas": [
+        "Greece",
+        "Kenya",
+        "Mali"
+      ]
+    },
+    {
+      "cluster": 8,
+      "n": 1110,
+      "yield_mean": 42716.23243243243,
+      "rain_mean": 2630.9324324324325,
+      "temp_mean": 25.28556906906907,
+      "pest_mean": 11047.133513513514,
+      "top_crops": [
+        "Maize",
+        "Rice, paddy",
+        "Sweet potatoes"
+      ],
+      "top_areas": [
+        "Ecuador",
+        "Colombia",
+        "Papua New Guinea"
+      ]
+    }
+  ]
+}

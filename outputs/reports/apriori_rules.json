@@ -1,0 +1,597 @@
+{
+  "total": 87,
+  "rules_high_yield": 11,
+  "rules_low_yield": 8,
+  "top50": [
+    {
+      "antecedents": [
+        "rain_Low",
+        "yield_High"
+      ],
+      "consequents": [
+        "crop_Potatoes"
+      ],
+      "support": 0.0623000761614623,
+      "confidence": 0.5855404438081604,
+      "lift": 3.676779544333403
+    },
+    {
+      "antecedents": [
+        "temp_Cold",
+        "yield_High"
+      ],
+      "consequents": [
+        "crop_Potatoes"
+      ],
+      "support": 0.07182025894897182,
+      "confidence": 0.5394736842105263,
+      "lift": 3.3875128998968007
+    },
+    {
+      "antecedents": [
+        "crop_Potatoes"
+      ],
+      "consequents": [
+        "temp_Cold",
+        "yield_High"
+      ],
+      "support": 0.07182025894897182,
+      "confidence": 0.4509803921568627,
+      "lift": 3.3875128998968007
+    },
+    {
+      "antecedents": [
+        "crop_Potatoes",
+        "temp_Cold"
+      ],
+      "consequents": [
+        "yield_High"
+      ],
+      "support": 0.07182025894897182,
+      "confidence": 0.9978835978835978,
+      "lift": 2.993422810192287
+    },
+    {
+      "antecedents": [
+        "crop_Potatoes",
+        "pest_HighPest"
+      ],
+      "consequents": [
+        "yield_High"
+      ],
+      "support": 0.051104341203351104,
+      "confidence": 0.9911373707533234,
+      "lift": 2.9731856700916466
+    },
+    {
+      "antecedents": [
+        "crop_Potatoes",
+        "pest_ModeratePest"
+      ],
+      "consequents": [
+        "yield_High"
+      ],
+      "support": 0.05742574257425743,
+      "confidence": 0.9766839378238342,
+      "lift": 2.929828673435445
+    },
+    {
+      "antecedents": [
+        "pest_ModeratePest",
+        "yield_High"
+      ],
+      "consequents": [
+        "crop_Potatoes"
+      ],
+      "support": 0.05742574257425743,
+      "confidence": 0.4645717806531116,
+      "lift": 2.9171819607725276
+    },
+    {
+      "antecedents": [
+        "crop_Potatoes",
+        "rain_Low"
+      ],
+      "consequents": [
+        "yield_High"
+      ],
+      "support": 0.0623000761614623,
+      "confidence": 0.958968347010551,
+      "lift": 2.8766859484232428
+    },
+    {
+      "antecedents": [
+        "crop_Potatoes"
+      ],
+      "consequents": [
+        "yield_High"
+      ],
+      "support": 0.14196496572734196,
+      "confidence": 0.8914395026303203,
+      "lift": 2.6741148433941295
+    },
+    {
+      "antecedents": [
+        "rain_Low",
+        "temp_Hot"
+      ],
+      "consequents": [
+        "pest_LowPest"
+      ],
+      "support": 0.05133282559025133,
+      "confidence": 0.8456712672521957,
+      "lift": 2.5362411464187598
+    },
+    {
+      "antecedents": [
+        "crop_Potatoes",
+        "rain_Medium"
+      ],
+      "consequents": [
+        "yield_High"
+      ],
+      "support": 0.04478293983244478,
+      "confidence": 0.8436154949784791,
+      "lift": 2.5306537466455175
+    },
+    {
+      "antecedents": [
+        "pest_ModeratePest",
+        "temp_Hot"
+      ],
+      "consequents": [
+        "rain_High"
+      ],
+      "support": 0.0872048743335872,
+      "confidence": 0.7731262660364617,
+      "lift": 2.369548989976364
+    },
+    {
+      "antecedents": [
+        "crop_Soybeans"
+      ],
+      "consequents": [
+        "yield_Low"
+      ],
+      "support": 0.07387661843107388,
+      "confidence": 0.7809983896940419,
+      "lift": 2.342816736733555
+    },
+    {
+      "antecedents": [
+        "crop_Sorghum"
+      ],
+      "consequents": [
+        "yield_Low"
+      ],
+      "support": 0.08073115003808073,
+      "confidence": 0.7386759581881533,
+      "lift": 2.215859111494278
+    },
+    {
+      "antecedents": [
+        "crop_Cassava"
+      ],
+      "consequents": [
+        "yield_High"
+      ],
+      "support": 0.04912414318354912,
+      "confidence": 0.6854410201912858,
+      "lift": 2.056166459929537
+    },
+    {
+      "antecedents": [
+        "rain_Medium",
+        "yield_Low"
+      ],
+      "consequents": [
+        "pest_LowPest"
+      ],
+      "support": 0.0757044935262757,
+      "confidence": 0.6738983050847457,
+      "lift": 2.021079201864484
+    },
+    {
+      "antecedents": [
+        "crop_Rice_paddy"
+      ],
+      "consequents": [
+        "yield_Medium"
+      ],
+      "support": 0.07677075399847677,
+      "confidence": 0.6711051930758988,
+      "lift": 2.0136223000654825
+    },
+    {
+      "antecedents": [
+        "pest_ModeratePest",
+        "rain_High"
+      ],
+      "consequents": [
+        "temp_Hot"
+      ],
+      "support": 0.0872048743335872,
+      "confidence": 0.6699824458747806,
+      "lift": 2.0111727284718497
+    },
+    {
+      "antecedents": [
+        "rain_Medium",
+        "temp_Hot"
+      ],
+      "consequents": [
+        "pest_LowPest"
+      ],
+      "support": 0.06450875856816451,
+      "confidence": 0.6695652173913045,
+      "lift": 2.0080838977496183
+    },
+    {
+      "antecedents": [
+        "crop_Wheat",
+        "yield_Medium"
+      ],
+      "consequents": [
+        "temp_Cold"
+      ],
+      "support": 0.04234577303884235,
+      "confidence": 0.6548881036513546,
+      "lift": 1.9609306273528588
+    },
+    {
+      "antecedents": [
+        "pest_HighPest",
+        "rain_Medium"
+      ],
+      "consequents": [
+        "temp_Cold"
+      ],
+      "support": 0.05407463823305408,
+      "confidence": 0.6501831501831502,
+      "lift": 1.9468425910843241
+    },
+    {
+      "antecedents": [
+        "pest_LowPest",
+        "temp_Temperate"
+      ],
+      "consequents": [
+        "rain_Medium"
+      ],
+      "support": 0.07448591012947449,
+      "confidence": 0.631375080697224,
+      "lift": 1.9189710207302202
+    },
+    {
+      "antecedents": [
+        "temp_Hot",
+        "yield_High"
+      ],
+      "consequents": [
+        "rain_High"
+      ],
+      "support": 0.06884996191926886,
+      "confidence": 0.6046822742474917,
+      "lift": 1.8532862420330452
+    },
+    {
+      "antecedents": [
+        "rain_Medium",
+        "temp_Temperate"
+      ],
+      "consequents": [
+        "pest_LowPest"
+      ],
+      "support": 0.07448591012947449,
+      "confidence": 0.6123982467125861,
+      "lift": 1.8366352168424522
+    },
+    {
+      "antecedents": [
+        "pest_HighPest",
+        "rain_Low"
+      ],
+      "consequents": [
+        "temp_Cold"
+      ],
+      "support": 0.0833968012185834,
+      "confidence": 0.6124161073825504,
+      "lift": 1.8337567821967813
+    },
+    {
+      "antecedents": [
+        "pest_LowPest",
+        "rain_High"
+      ],
+      "consequents": [
+        "temp_Hot"
+      ],
+      "support": 0.04927646610814928,
+      "confidence": 0.5985198889916744,
+      "lift": 1.7966543535575412
+    },
+    {
+      "antecedents": [
+        "crop_Wheat",
+        "temp_Cold"
+      ],
+      "consequents": [
+        "yield_Medium"
+      ],
+      "support": 0.04234577303884235,
+      "confidence": 0.5883597883597883,
+      "lift": 1.7653482680904984
+    },
+    {
+      "antecedents": [
+        "crop_Sweet_potatoes"
+      ],
+      "consequents": [
+        "yield_High"
+      ],
+      "support": 0.05133282559025133,
+      "confidence": 0.5795356835769562,
+      "lift": 1.7384746459596605
+    },
+    {
+      "antecedents": [
+        "temp_Cold",
+        "yield_Low"
+      ],
+      "consequents": [
+        "rain_Low"
+      ],
+      "support": 0.042955064737242955,
+      "confidence": 0.5968253968253968,
+      "lift": 1.7314002342725279
+    },
+    {
+      "antecedents": [
+        "rain_Low",
+        "yield_Medium"
+      ],
+      "consequents": [
+        "temp_Cold"
+      ],
+      "support": 0.06694592536176694,
+      "confidence": 0.5748855461085676,
+      "lift": 1.7213790696477747
+    },
+    {
+      "antecedents": [
+        "pest_LowPest",
+        "yield_High"
+      ],
+      "consequents": [
+        "temp_Hot"
+      ],
+      "support": 0.046001523229246,
+      "confidence": 0.571969696969697,
+      "lift": 1.716955217469621
+    },
+    {
+      "antecedents": [
+        "crop_Cassava"
+      ],
+      "consequents": [
+        "temp_Hot"
+      ],
+      "support": 0.04036557501904037,
+      "confidence": 0.563230605738576,
+      "lift": 1.6907219600703025
+    },
+    {
+      "antecedents": [
+        "rain_High",
+        "yield_Low"
+      ],
+      "consequents": [
+        "temp_Hot"
+      ],
+      "support": 0.055521706016755525,
+      "confidence": 0.5599078341013825,
+      "lift": 1.680747567844342
+    },
+    {
+      "antecedents": [
+        "rain_High",
+        "yield_High"
+      ],
+      "consequents": [
+        "temp_Hot"
+      ],
+      "support": 0.06884996191926886,
+      "confidence": 0.5580246913580247,
+      "lift": 1.6750946953659955
+    },
+    {
+      "antecedents": [
+        "temp_Hot",
+        "yield_Low"
+      ],
+      "consequents": [
+        "pest_LowPest"
+      ],
+      "support": 0.06527037319116527,
+      "confidence": 0.5483045425463852,
+      "lift": 1.6444126641466508
+    },
+    {
+      "antecedents": [
+        "pest_HighPest",
+        "yield_High"
+      ],
+      "consequents": [
+        "temp_Cold"
+      ],
+      "support": 0.0702970297029703,
+      "confidence": 0.543580683156655,
+      "lift": 1.6276429577757991
+    },
+    {
+      "antecedents": [
+        "rain_High"
+      ],
+      "consequents": [
+        "temp_Hot"
+      ],
+      "support": 0.1760853008377761,
+      "confidence": 0.5396825396825398,
+      "lift": 1.620034692737025
+    },
+    {
+      "antecedents": [
+        "temp_Hot"
+      ],
+      "consequents": [
+        "rain_High"
+      ],
+      "support": 0.1760853008377761,
+      "confidence": 0.5285779606767261,
+      "lift": 1.6200346927370248
+    },
+    {
+      "antecedents": [
+        "pest_HighPest",
+        "yield_Medium"
+      ],
+      "consequents": [
+        "temp_Cold"
+      ],
+      "support": 0.06686976389946687,
+      "confidence": 0.5389809699201965,
+      "lift": 1.6138700422011811
+    },
+    {
+      "antecedents": [
+        "temp_Hot",
+        "yield_Medium"
+      ],
+      "consequents": [
+        "pest_LowPest"
+      ],
+      "support": 0.05384615384615385,
+      "confidence": 0.5372340425531915,
+      "lift": 1.611211278831294
+    },
+    {
+      "antecedents": [
+        "rain_High",
+        "temp_Temperate"
+      ],
+      "consequents": [
+        "pest_HighPest"
+      ],
+      "support": 0.047677075399847675,
+      "confidence": 0.5364181662382176,
+      "lift": 1.6102356018993593
+    },
+    {
+      "antecedents": [
+        "pest_LowPest",
+        "temp_Temperate"
+      ],
+      "consequents": [
+        "yield_Low"
+      ],
+      "support": 0.06268088347296268,
+      "confidence": 0.5313105229180116,
+      "lift": 1.593810181839957
+    },
+    {
+      "antecedents": [
+        "pest_LowPest",
+        "rain_Low"
+      ],
+      "consequents": [
+        "temp_Hot"
+      ],
+      "support": 0.05133282559025133,
+      "confidence": 0.5302911093627065,
+      "lift": 1.591843224950237
+    },
+    {
+      "antecedents": [
+        "temp_Cold",
+        "yield_High"
+      ],
+      "consequents": [
+        "pest_HighPest"
+      ],
+      "support": 0.0702970297029703,
+      "confidence": 0.5280320366132724,
+      "lift": 1.5850618748816339
+    },
+    {
+      "antecedents": [
+        "temp_Hot",
+        "yield_Medium"
+      ],
+      "consequents": [
+        "rain_High"
+      ],
+      "support": 0.05171363290175171,
+      "confidence": 0.5159574468085105,
+      "lift": 1.5813541728748233
+    },
+    {
+      "antecedents": [
+        "pest_LowPest",
+        "yield_Medium"
+      ],
+      "consequents": [
+        "temp_Hot"
+      ],
+      "support": 0.05384615384615385,
+      "confidence": 0.5225424981522544,
+      "lift": 1.5685832191904665
+    },
+    {
+      "antecedents": [
+        "crop_Wheat"
+      ],
+      "consequents": [
+        "temp_Cold"
+      ],
+      "support": 0.07197258187357197,
+      "confidence": 0.5220994475138122,
+      "lift": 1.5633217208338321
+    },
+    {
+      "antecedents": [
+        "temp_Cold",
+        "yield_Medium"
+      ],
+      "consequents": [
+        "pest_HighPest"
+      ],
+      "support": 0.06686976389946687,
+      "confidence": 0.5189125295508275,
+      "lift": 1.557686674211789
+    },
+    {
+      "antecedents": [
+        "rain_Medium",
+        "yield_High"
+      ],
+      "consequents": [
+        "temp_Cold"
+      ],
+      "support": 0.05384615384615385,
+      "confidence": 0.5198529411764706,
+      "lift": 1.556595009725669
+    },
+    {
+      "antecedents": [
+        "rain_Low",
+        "temp_Cold"
+      ],
+      "consequents": [
+        "pest_HighPest"
+      ],
+      "support": 0.0833968012185834,
+      "confidence": 0.5160226201696513,
+      "lift": 1.5490116604543946
+    }
+  ]
+}
