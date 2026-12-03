@@ -22,7 +22,7 @@ render_sidebar()
 st.markdown("""
 <div class="header-banner">
     <h1>🌾 HỆ THỐNG DỰ BÁO NĂNG SUẤT CÂY TRỒNG</h1>
-    <p>Học phần CO3029 — Khai phá dữ liệu | Đề tài: Dự báo Năng suất cây trồng | Nguyễn Trí Thành — 2313127 — L01</p>
+    <p>Học phần CO3029 — Khai phá dữ liệu | Đề tài: Dự báo Năng suất cây trồng | Nguyễn Trí Thành — 2313127 — L02</p>
 </div>
 """, unsafe_allow_html=True)
 

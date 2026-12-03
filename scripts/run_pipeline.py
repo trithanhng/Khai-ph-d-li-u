@@ -240,7 +240,7 @@ def main():
 
     print("=" * 60)
     print("  DỰ BÁO NĂNG SUẤT CÂY TRỒNG")
-    print("  CO3029 | Nguyễn Trí Thành — 2313127 — L01")
+    print("  CO3029 | Nguyễn Trí Thành — 2313127 — L02")
     print("=" * 60)
 
     if args.step == "all":

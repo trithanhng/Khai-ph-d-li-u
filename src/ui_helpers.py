@@ -348,7 +348,7 @@ def render_sidebar():
         - **Giảng viên:** TS. Bùi Tiến Đức
         - **Sinh viên:** Nguyễn Trí Thành
         - **MSSV:** 2313127
-        - **Lớp:** L01
+        - **Lớp:** L02
         - **Tập dữ liệu:** Kaggle Crop Yield (1990–2013)
         - **Quy mô:** 28,242 dòng × 101 quốc gia
         """)

@@ -14,7 +14,7 @@
 
 **Họ và tên:** Nguyễn Trí Thành  
 **MSSV:** 2313127  
-**Lớp:** L01
+**Lớp:** L02
 
 **Tập dữ liệu:** Kaggle Crop Yield Prediction Dataset (FAO, World Bank, FAOSTAT)  
 **Mô hình chủ lực:** XGBoost Regressor (Hyperparameter Tuned)  
